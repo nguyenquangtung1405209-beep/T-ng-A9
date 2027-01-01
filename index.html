@@ -1,0 +1,357 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mục tiêu định hướng lớp 12A9</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4f6fa;
+    color: #1c2940;
+    line-height: 1.7;
+}
+
+header {
+    background: #101f3c;
+    color: white;
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #e4bd72;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #e4bd72;
+}
+
+.hero {
+    min-height: 530px;
+    background: linear-gradient(120deg,
+        rgba(10,25,52,.96),
+        rgba(24,49,83,.88)),
+        url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.hero h1 {
+    font-size: clamp(32px, 6vw, 55px);
+    color: #e4bd72;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 19px;
+    max-width: 700px;
+}
+
+.hero .school {
+    letter-spacing: 3px;
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 13px 30px;
+    background: #d6ad65;
+    color: #10213d;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+section {
+    padding: 65px 9%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 30px;
+    color: #14294b;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #777;
+    margin-bottom: 40px;
+}
+
+.intro {
+    max-width: 950px;
+    margin: auto;
+    text-align: center;
+    font-size: 17px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 28px;
+    border-radius: 15px;
+    border-bottom: 4px solid #d6ad65;
+    box-shadow: 0 5px 20px rgba(0,0,0,.06);
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+}
+
+.card .icon {
+    font-size: 35px;
+    margin-bottom: 12px;
+}
+
+.card h3 {
+    color: #18365f;
+    margin-bottom: 12px;
+}
+
+.card ul {
+    padding-left: 20px;
+}
+
+.target {
+    background: #14294b;
+    color: white;
+}
+
+.target .section-title {
+    color: #e4bd72;
+}
+
+.target-box {
+    background: rgba(255,255,255,.08);
+    border: 1px solid rgba(255,255,255,.2);
+    padding: 25px;
+    margin-bottom: 18px;
+    border-radius: 12px;
+}
+
+.target-box h3 {
+    color: #e4bd72;
+    margin-bottom: 8px;
+}
+
+.quote {
+    text-align: center;
+    padding: 70px 15px;
+    background: #e9edf4;
+}
+
+.quote h2 {
+    color: #14294b;
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.quote p {
+    font-style: italic;
+    font-size: 19px;
+}
+
+footer {
+    background: #0b1930;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+footer strong {
+    color: #e4bd72;
+}
+
+@media(max-width:600px) {
+    header {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    section {
+        padding: 45px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">12A9 | FUTURE</div>
+    <nav>
+        <a href="#home">Trang chủ</a>
+        <a href="#gioithieu">Giới thiệu</a>
+        <a href="#muctieu">Mục tiêu</a>
+        <a href="#dinhhuong">Định hướng</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <div class="school">TRƯỜNG THPT MỸ ĐỨC A</div>
+    <h1>MỤC TIÊU ĐỊNH HƯỚNG<br>LỚP 12A9</h1>
+    <p>
+        Xây dựng mục tiêu hôm nay – Kiến tạo tương lai ngày mai.
+        Đoàn kết, nỗ lực và không ngừng phát triển.
+    </p>
+    <a href="#muctieu" class="btn">KHÁM PHÁ MỤC TIÊU</a>
+</div>
+
+<section id="gioithieu">
+    <h2 class="section-title">GIỚI THIỆU CHUNG</h2>
+    <p class="subtitle">Tập thể lớp 12A9 – Trường THPT Mỹ Đức A</p>
+
+    <div class="intro">
+        Lớp 12A9 là một tập thể đoàn kết, năng động và luôn hướng tới
+        những giá trị tích cực trong học tập cũng như cuộc sống.
+        Trong năm học cuối cấp, mỗi thành viên đều cần xác định
+        mục tiêu rõ ràng, chủ động học tập và chuẩn bị hành trang
+        vững chắc cho chặng đường tương lai.
+    </div>
+</section>
+
+<section id="muctieu">
+    <h2 class="section-title">MỤC TIÊU TRỌNG TÂM</h2>
+    <p class="subtitle">Bốn mục tiêu quan trọng của tập thể 12A9</p>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="icon">📚</div>
+            <h3>01. Học tập</h3>
+            <ul>
+                <li>Nâng cao kết quả học tập.</li>
+                <li>Chủ động ôn luyện kiến thức.</li>
+                <li>Phấn đấu đạt kết quả tốt trong kỳ thi tốt nghiệp THPT.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <div class="icon">🎓</div>
+            <h3>02. Đại học – Nghề nghiệp</h3>
+            <ul>
+                <li>Xác định ngành học phù hợp.</li>
+                <li>Tìm hiểu các trường đại học.</li>
+                <li>Định hướng nghề nghiệp lâu dài.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <div class="icon">🤝</div>
+            <h3>03. Kỹ năng sống</h3>
+            <ul>
+                <li>Phát triển kỹ năng giao tiếp.</li>
+                <li>Rèn luyện tinh thần trách nhiệm.</li>
+                <li>Biết hợp tác và làm việc nhóm.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <div class="icon">⭐</div>
+            <h3>04. Phát triển bản thân</h3>
+            <ul>
+                <li>Xây dựng tính tự giác.</li>
+                <li>Không ngừng sáng tạo.</li>
+                <li>Tự tin và bản lĩnh trước thử thách.</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+<section class="target" id="dinhhuong">
+    <h2 class="section-title">ĐỊNH HƯỚNG TƯƠNG LAI</h2>
+    <p class="subtitle" style="color:#c5cedb">
+        Lựa chọn đúng hướng – Nỗ lực đúng cách – Thành công bền vững
+    </p>
+
+    <div class="target-box">
+        <h3>01. Đối với học tập</h3>
+        Tập trung củng cố kiến thức lớp 12, xây dựng phương pháp
+        học tập hiệu quả và chuẩn bị tốt cho kỳ thi tốt nghiệp THPT.
+    </div>
+
+    <div class="target-box">
+        <h3>02. Đối với lựa chọn ngành nghề</h3>
+        Tìm hiểu sở thích, năng lực cá nhân, nhu cầu xã hội và
+        thông tin tuyển sinh để lựa chọn ngành nghề phù hợp.
+    </div>
+
+    <div class="target-box">
+        <h3>03. Đối với cuộc sống</h3>
+        Hình thành lối sống tích cực, có trách nhiệm với bản thân,
+        gia đình và xã hội.
+    </div>
+
+    <div class="target-box">
+        <h3>04. Đối với tập thể</h3>
+        Xây dựng môi trường học tập đoàn kết, hỗ trợ nhau cùng tiến bộ,
+        cùng nhau tạo nên những kỷ niệm đẹp của tuổi học trò.
+    </div>
+</section>
+
+<div class="quote">
+    <h2>THÔNG ĐIỆP CỦA 12A9</h2>
+    <p>
+        "Tuổi trẻ không chỉ là ước mơ, mà còn là hành trình
+        biến ước mơ thành hiện thực."
+    </p>
+    <br>
+    <strong>ĐOÀN KẾT – QUYẾT TÂM – BỨT PHÁ – THÀNH CÔNG</strong>
+</div>
+
+<footer>
+    <strong>LỚP 12A9 – TRƯỜNG THPT MỸ ĐỨC A</strong>
+    <p>Định hướng tương lai – Chinh phục ước mơ</p>
+    <p>© 2027 | Tập thể 12A9</p>
+</footer>
+
+</body>
+</html>
